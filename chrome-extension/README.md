@@ -5,6 +5,7 @@ Esta extensão transforma campos `<select>` com muitas opções em campos de bus
 ## 🎯 Problema que resolve
 
 Quando você tem um `<select>` com centenas de opções de domínios, fica muito difícil encontrar o que precisa. Esta extensão adiciona:
+
 - ✅ Campo de busca para filtrar os domínios
 - ✅ Navegação com teclado (setas, Enter, ESC)
 - ✅ Interface moderna e responsiva
@@ -30,6 +31,7 @@ Clone este repositório ou baixe os arquivos da pasta `chrome-extension`.
 ### Passo 3: Adicionar ícones (opcional)
 
 Para aparecer um ícone bonito, crie 3 imagens PNG:
+
 - `icon16.png` (16x16 pixels)
 - `icon48.png` (48x48 pixels)  
 - `icon128.png` (128x128 pixels)
@@ -73,14 +75,17 @@ chrome-extension/
 ## 🐛 Solução de problemas
 
 ### A extensão não aparece
+
 - Verifique se o "Modo do desenvolvedor" está ativo
 - Recarregue a extensão em `chrome://extensions/`
 
 ### O campo não aparece em um site específico
+
 - Abra o Console (F12) e verifique se há erros
 - Recarregue a página após instalar a extensão
 
 ### O select original ainda aparece
+
 - A extensão esconde o select original e cria um novo
 - Se ambos aparecem, pode haver conflito com CSS do site
 
@@ -95,7 +100,8 @@ Após fazer alterações nos arquivos:
 ## 🎯 Alvos específicos
 
 A extensão prioriza:
-- `<select id="softdomain">` 
+
+- `<select id="softdomain">`
 - `<select name="softdomain">`
 - Qualquer `<select>` com mais de 10 opções
 
@@ -109,6 +115,7 @@ A extensão prioriza:
 ## 🤝 Contribuindo
 
 Sinta-se livre para melhorar a extensão:
+
 - Adicione novos recursos
 - Melhore o design
 - Corrija bugs

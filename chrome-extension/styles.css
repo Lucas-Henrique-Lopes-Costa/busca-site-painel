@@ -1,178 +1,181 @@
 /* Estilos para o campo de busca customizado */
 
 .searchable-select-wrapper {
-  position: relative;
-  display: inline-block;
-  width: 100%;
-  max-width: 400px;
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 400px;
 }
 
 .searchable-select-input {
-  width: 100%;
-  padding: 8px 12px;
-  font-size: 14px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
-  background-color: white;
-  cursor: text;
-  transition: border-color 0.2s, box-shadow 0.2s;
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: white;
+    cursor: text;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .searchable-select-input:focus {
-  outline: none;
-  border-color: #4CAF50;
-  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
 }
 
 .searchable-select-dropdown {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  margin-top: 4px;
-  background: white;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-  z-index: 9999;
-  max-height: 300px;
-  overflow: hidden;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 4px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 9999;
+    max-height: 300px;
+    overflow: hidden;
 }
 
 .searchable-select-options {
-  max-height: 300px;
-  overflow-y: auto;
-  overflow-x: hidden;
+    max-height: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 /* Scrollbar customizada */
 .searchable-select-options::-webkit-scrollbar {
-  width: 8px;
+    width: 8px;
 }
 
 .searchable-select-options::-webkit-scrollbar-track {
-  background: #f1f1f1;
-  border-radius: 4px;
+    background: #f1f1f1;
+    border-radius: 4px;
 }
 
 .searchable-select-options::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 4px;
+    background: #888;
+    border-radius: 4px;
 }
 
 .searchable-select-options::-webkit-scrollbar-thumb:hover {
-  background: #555;
+    background: #555;
 }
 
 .searchable-select-option {
-  padding: 10px 12px;
-  cursor: pointer;
-  transition: background-color 0.15s;
-  font-size: 14px;
-  border-bottom: 1px solid #f0f0f0;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+    font-size: 14px;
+    border-bottom: 1px solid #f0f0f0;
 }
 
 .searchable-select-option:last-child {
-  border-bottom: none;
+    border-bottom: none;
 }
 
 .searchable-select-option:hover {
-  background-color: #f5f5f5;
+    background-color: #f5f5f5;
 }
 
 .searchable-select-option.selected {
-  background-color: #e8f5e9;
-  color: #2e7d32;
-  font-weight: 500;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-weight: 500;
 }
 
 .searchable-select-option.focused {
-  background-color: #e3f2fd;
-  outline: 2px solid #2196F3;
-  outline-offset: -2px;
+    background-color: #e3f2fd;
+    outline: 2px solid #2196F3;
+    outline-offset: -2px;
 }
 
 .searchable-select-no-results {
-  padding: 20px 12px;
-  text-align: center;
-  color: #999;
-  font-style: italic;
-  font-size: 14px;
+    padding: 20px 12px;
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    font-size: 14px;
 }
 
 /* Animação de entrada */
 @keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .searchable-select-dropdown[style*="display: block"] {
-  animation: slideDown 0.2s ease-out;
+    animation: slideDown 0.2s ease-out;
 }
 
 /* Responsividade para mobile */
 @media (max-width: 768px) {
-  .searchable-select-wrapper {
-    max-width: 100%;
-  }
-  
-  .searchable-select-dropdown {
-    max-height: 250px;
-  }
-  
-  .searchable-select-options {
-    max-height: 250px;
-  }
-  
-  .searchable-select-option {
-    padding: 12px 10px;
-    font-size: 16px; /* Aumenta para mobile para evitar zoom */
-  }
-  
-  .searchable-select-input {
-    font-size: 16px; /* Aumenta para mobile para evitar zoom */
-  }
+    .searchable-select-wrapper {
+        max-width: 100%;
+    }
+
+    .searchable-select-dropdown {
+        max-height: 250px;
+    }
+
+    .searchable-select-options {
+        max-height: 250px;
+    }
+
+    .searchable-select-option {
+        padding: 12px 10px;
+        font-size: 16px;
+        /* Aumenta para mobile para evitar zoom */
+    }
+
+    .searchable-select-input {
+        font-size: 16px;
+        /* Aumenta para mobile para evitar zoom */
+    }
 }
 
 /* Modo escuro (opcional) */
 @media (prefers-color-scheme: dark) {
-  .searchable-select-input {
-    background-color: #2d2d2d;
-    color: #e0e0e0;
-    border-color: #555;
-  }
-  
-  .searchable-select-dropdown {
-    background-color: #2d2d2d;
-    border-color: #555;
-  }
-  
-  .searchable-select-option {
-    color: #e0e0e0;
-    border-bottom-color: #404040;
-  }
-  
-  .searchable-select-option:hover {
-    background-color: #3d3d3d;
-  }
-  
-  .searchable-select-option.selected {
-    background-color: #1b5e20;
-    color: #a5d6a7;
-  }
-  
-  .searchable-select-options::-webkit-scrollbar-track {
-    background: #1e1e1e;
-  }
-  
-  .searchable-select-options::-webkit-scrollbar-thumb {
-    background: #555;
-  }
+    .searchable-select-input {
+        background-color: #2d2d2d;
+        color: #e0e0e0;
+        border-color: #555;
+    }
+
+    .searchable-select-dropdown {
+        background-color: #2d2d2d;
+        border-color: #555;
+    }
+
+    .searchable-select-option {
+        color: #e0e0e0;
+        border-bottom-color: #404040;
+    }
+
+    .searchable-select-option:hover {
+        background-color: #3d3d3d;
+    }
+
+    .searchable-select-option.selected {
+        background-color: #1b5e20;
+        color: #a5d6a7;
+    }
+
+    .searchable-select-options::-webkit-scrollbar-track {
+        background: #1e1e1e;
+    }
+
+    .searchable-select-options::-webkit-scrollbar-thumb {
+        background: #555;
+    }
 }
