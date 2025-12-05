@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Busca de Domínios - Select Melhorado",
+  "version": "1.0",
+  "description": "Adiciona busca/filtro em campos select de domínios para facilitar a seleção",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
